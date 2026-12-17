@@ -1,0 +1,46 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+secrets*
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local data and large outputs
+data/raw/
+data/processed/
+data/cache/
+models/weights/
+experiments/**/outputs/
+results/large/
+*.tif
+*.tiff
+*.vrt
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.parquet
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/

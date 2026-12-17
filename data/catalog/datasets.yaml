@@ -1,0 +1,11 @@
+schema_version: 1
+project: HAWM-GLOBAL
+default_equal_area_crs: EPSG:6933
+candidate_grid_resolutions_m: [500, 1000]
+rules:
+  - Preserve native source data and native grid definitions.
+  - Never equate missing data with zero.
+  - Record whether a product is observed, estimated, reconstructed, or projected.
+  - Record future-information use for reconstructed historical products.
+  - Store large data outside Git and record SHA-256 checksums.
+datasets: []
